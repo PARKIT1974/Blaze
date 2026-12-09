@@ -86,10 +86,10 @@
     },
 	{
         "iconUrl": "https://i.imgur.com/6ulvSyx.png",
-        "fileHash": "sha256-486ed02843c25b0d7568d73c15fc9500ea435f774840545b7478373de34c5ea3",
+        "fileHash": "sha256-3d9c468a811ee526c4a6e84ecaad0f46123343fd58342d67b04c4aff87453d02",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/PARKIT1974/Blaze",
-        "fileSize": 41624,
+        "fileSize": 36500,
         "status": 1,
         "language": "id",
         "authors": [
