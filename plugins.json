@@ -272,6 +272,27 @@
         "apiVersion": 1,
         "fileHash": "sha256-0f5e26c416da72f93fc73b2425333ee5d638b96fcc981190e17a97bc586bb508"
     },
+	{
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://tv9.nontondrama.my&sz=%size%",
+        "fileHash": "sha256-2062804f720a67ad000ae6190df4d3e0cfc682afebc0ee4ce907f9465890c7b5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+        "description": "Provider dengan Subtitle Indonesia Terbaik (direct n o n ton - i ndo)",
+		"fileSize": 37662,
+        "status": 1,
+        "language": "id",
+        "authors": [
+            "Blaze"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 8,
+        "internalName": "LK21",
+        "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/LK21.cs3",
+        "name": "LK21"
+    },
     {
         "url": "https://github.com/PARKIT1974/Blaze/raw/refs/heads/builds/MovieBox.cs3",
         "status": 1,
@@ -297,10 +318,10 @@
     },
 	{
         "iconUrl": "https://i.imgur.com/hKSGoUN.png",
-        "fileHash": "sha256-a5cf2ea08d48f9e8982c415db758195c7ce624597e65ed2d0678e66bde2ae4f2",
+        "fileHash": "sha256-77f9b38d8a32db4ef1f17252b28a07690c3fb404e4e219f69ed0e2f787c7b93e",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 47300,
+        "repositoryUrl": "https://github.com/PARKIT1974/Blaze",
+        "fileSize": 46925,
         "status": 1,
         "language": "id",
         "authors": [
@@ -313,8 +334,8 @@
         ],
         "version": 10,
         "internalName": "Ngefilm",
-        "description": "Ngefilm - direct Pend ext clou d",
-        "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/Ngefilm.cs3",
+        "description": "Ngefilm - Source Pend ext clou d",
+        "url": "https://github.com/PARKIT1974/Blaze/raw/refs/heads/builds/Ngefilm.cs3",
         "name": "Ngefilm"
     },
 	{
@@ -341,10 +362,10 @@
     },
 	{
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://45.11.57.243&size=%size%",
-        "fileHash": "sha256-2c71c28994a181f54db7cae42ad57e2428d09b73374c66cf8055e30a0b0e1d7d",
+        "fileHash": "sha256-b62f7216448de525f6f1862437f85f6db2e72f4283c4bdd025c0d7846a816374",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 28323,
+        "repositoryUrl": "https://github.com/PARKIT1974/Blaze",
+        "fileSize": 35826,
         "status": 1,
         "language": "id",
         "authors": [
@@ -355,10 +376,10 @@
             "TvSeries",
             "Movie"
         ],
-        "version": 17,
+        "version": 1,
         "internalName": "Oppadrama",
-        "description": "Oppadrama - Drama Asia untuk anda (Direct Ext Cloud)",
-        "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/Oppadrama.cs3",
+        "description": "Oppadrama - Drama Asia untuk anda (Source n on ton - indo)",
+        "url": "https://github.com/PARKIT1974/Blaze/raw/refs/heads/builds/Oppadrama.cs3",
         "name": "Oppadrama"
     },
 	{
