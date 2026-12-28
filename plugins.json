@@ -109,14 +109,14 @@
 	{
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
         "status": 1,
-        "version": 41,
+        "version": 53,
         "name": "FourKHDHub",
         "internalName": "FourKHDHub",
         "authors": [
             "Blaze"
         ],
         "description": "4K Movies Extension by HDHUB4U (direct P h i sher)",
-        "fileSize": 139935,
+        "fileSize": 299112,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -125,7 +125,7 @@
         ],
         "iconUrl": "https://i.imgur.com/vghZj6g.jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-6111ed4148c6713a19d58ec1fba46aa21b0c6de380d594ad7c2e732520ba2d2f"
+        "fileHash": "sha256-fa7de19eeeecfacb4bcfb824d9b5837c4452945854d2854936910c349a17e7cd"
    },
    {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://free-reels.com&size=%size%",
@@ -150,14 +150,14 @@
 	{
         "url": "https://github.com/PARKIT1974/Blaze/raw/refs/heads/builds/IDLIX.cs3",
         "status": 1,
-        "version": 7,
+        "version": 10,
         "name": "IDLIX",
         "internalName": "IDLIX",
         "authors": [
             "Blaze"
         ],
         "description": "Movies & Series source My Ka ra ne",
-        "fileSize": 87219,
+        "fileSize": 93540,
         "repositoryUrl": "https://github.com/PARKIT1974/Blaze",
         "language": "id",
         "tvTypes": [
@@ -168,7 +168,7 @@
         ],
         "iconUrl": "https://i.imgur.com/X3I2M8M.png",
         "apiVersion": 1,
-        "fileHash": "sha256-4aee453b6a4c25cdfa29f12df6e2b3005d3fb7e76765af2d556d5833e7f2c1ec"
+        "fileHash": "sha256-9e6b0a30824165e6e8c4f5ccf903e525d9ca0bec49b08b8b67e5c8581c26b40e"
     },
 	{
     "iconUrl": "https://i.imgur.com/UvCzfJi.png",
@@ -253,14 +253,14 @@
 	{
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/LayarKacaProvider.cs3",
         "status": 1,
-        "version": 10,
+        "version": 11,
         "name": "LayarKacaProvider",
         "internalName": "LayarKacaProvider",
         "authors": [
             "Blaze"
         ],
         "description": "Provider dengan Subtitle Indonesia Terbaik (direct Phi sh er)",
-		"fileSize": 121015,
+		"fileSize": 222815,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "id",
         "tvTypes": [
@@ -270,19 +270,19 @@
         ],
         "iconUrl": "https://i.imgur.com/qwLT5PG.png",
         "apiVersion": 1,
-        "fileHash": "sha256-5771129cbe318e43e2d1798129b15a714f6d388d4c827c42ad4a90d823a87e20"
+        "fileHash": "sha256-0f5e26c416da72f93fc73b2425333ee5d638b96fcc981190e17a97bc586bb508"
     },
     {
         "url": "https://github.com/PARKIT1974/Blaze/raw/refs/heads/builds/MovieBox.cs3",
         "status": 1,
-        "version": 7,
+        "version": 8,
         "name": "MovieBox",
         "internalName": "MovieBox",
         "authors": [
             "Blaze"
         ],
         "description": "MOVIEBOX source My Karane Short TV Berfungsi dan ada khusus pakai SEARCH juga bagus (INDONESIA)",
-        "fileSize": 98748,
+        "fileSize": 111130,
         "repositoryUrl": "https://github.com/PARKIT1974/Blaze",
         "language": "id",
         "tvTypes": [
@@ -293,28 +293,7 @@
         ],
         "iconUrl": "https://i.imgur.com/dtIQAxr.jpeg",
         "apiVersion": 1,
-        "fileHash": "sha256-f70d49454f0d77f6b9f68a7da2a067ee1730daa374dd06224dbb7e64cde866f5"
-    },
-	{
-        "iconUrl": "https://i.imgur.com/QHZ3v9h.png",
-        "fileHash": "sha256-bb83ddaca917a3ea375a7af0c2bc2d9d74b1bd5ca75a40891efcde1ef9dc1500",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/PARKIT1974/Blaze/",
-        "fileSize": 38420,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Blaze"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 12,
-        "internalName": "MovieBoxProvider",
-        "description": "MOVIEBOX Provider direct Blaze from n u y u l 97 (INDONESIA)",
-        "url": "https://github.com/PARKIT1974/Blaze/raw/refs/heads/builds/MovieBoxProvider.cs3",
-        "name": "MovieBoxProvider"
+        "fileHash": "sha256-2a0598776033da1de74a8af96d453814aff5453a6cf1fc2c3390ce52471708fd"
     },
 	{
         "iconUrl": "https://i.imgur.com/hKSGoUN.png",
