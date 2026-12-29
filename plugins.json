@@ -320,26 +320,26 @@
         "name": "Pencurimovie"
     },
 	{
-        "iconUrl": "https://i.imgur.com/dFL1uBD.png",
-         "fileHash": "sha256-1c476ff38daa8ed906d32ec1c09a929658fb453798630c433f71024aaa303db4",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/PARKIT1974/Blaze",
-        "fileSize": 73662,
-        "status": 1,
-        "language": "id",
-        "authors": [
-            "Blaze"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie",
-            "Anime",
-            "AsianDrama"
-        ],
-        "version": 99,
-        "internalName": "Sflix",
-        "url": "https://github.com/PARKIT1974/Blaze/raw/refs/heads/builds/Sflix.cs3",
-        "name": "Sflix"
+        "url": "https://github.com/naisdr/nais-repo/raw/refs/heads/main/Sflix.cs3",
+    "status": 1,
+    "version": 99,
+    "name": "Sflix",
+    "internalName": "Sflix",
+    "authors": [
+      "Close"
+    ],
+    "fileSize": 73662,
+    "repositoryUrl": "https://naisflix.xo.je/z/",
+    "language": "id",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://sflix.film/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-1c476ff38daa8ed906d32ec1c09a929658fb453798630c433f71024aaa303db4"
     },
 	{
         "iconUrl": "https://i.imgur.com/fJnynrg.png",
