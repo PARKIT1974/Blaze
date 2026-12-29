@@ -318,51 +318,5 @@
         "description": "Pencurimovie - direct Pend e xt cl o ud",
         "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/Pencurimovie.cs3",
         "name": "Pencurimovie"
-    },
-	{
-        "url": "https://github.com/naisdr/nais-repo/raw/refs/heads/main/Sflix.cs3",
-    "status": 1,
-    "version": 99,
-    "name": "Sflix",
-    "internalName": "Sflix",
-    "authors": [
-      "Close"
-    ],
-    "fileSize": 73662,
-    "repositoryUrl": "https://naisflix.xo.je/z/",
-    "language": "id",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "Anime",
-      "AsianDrama"
-    ],
-    "iconUrl": "https://sflix.film/favicon.ico",
-    "apiVersion": 1,
-    "fileHash": "sha256-1c476ff38daa8ed906d32ec1c09a929658fb453798630c433f71024aaa303db4"
-    },
-	{
-        "iconUrl": "https://i.imgur.com/fJnynrg.png",
-        "fileHash": "sha256-6222961189f0a6ef1cc58d0d9ff66103099d9da73eaa27a94d728e0f945ec8bc",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Pendztagram/extcloudtcloud",
-        "fileSize": 329779,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "Blaze",
-            "So ra"
-        ],
-        "tvTypes": [
-            "AsianDrama",
-            "TvSeries",
-            "Anime",
-            "Movie"
-        ],
-        "version": 245,
-        "internalName": "SoraStream",
-        "description": "#1 best extention based on MultiAPI - direct Pend e xt c lo ud",
-        "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/SoraStream.cs3",
-        "name": "SoraStream"
     }
 ]
