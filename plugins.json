@@ -321,10 +321,10 @@
     },
 	{
         "iconUrl": "https://i.imgur.com/dFL1uBD.png",
-         "fileHash": "sha256-896c72b6af79649a21aae65b7b90f9ec0c0b77cae26c456010dfde3ccbe37d6d",
+         "fileHash": "sha256-1c476ff38daa8ed906d32ec1c09a929658fb453798630c433f71024aaa303db4",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/PARKIT1974/Blaze",
-        "fileSize": 35604,
+        "fileSize": 73662,
         "status": 1,
         "language": "id",
         "authors": [
@@ -336,7 +336,7 @@
             "Anime",
             "AsianDrama"
         ],
-        "version": 3,
+        "version": 99,
         "internalName": "Sflix",
         "url": "https://github.com/PARKIT1974/Blaze/raw/refs/heads/builds/Sflix.cs3",
         "name": "Sflix"
